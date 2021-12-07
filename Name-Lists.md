@@ -1,0 +1,68 @@
+ - AoW:P - Dvar
+ - AoW:P - Kir'Ko
+ - Catfolk
+ - D&D - Kobold
+ - Demon
+ - Dwarven
+ - ElderScrolls - Altmer
+ - ElderScrolls - Argonian
+ - ElderScrolls - Dremora
+ - ElderScrolls - Khajiit
+ - ElderScrolls - Orc
+ - ElderScrolls - Spriggan
+ - Elven
+ - Extra - Arthropoid 1
+ - Extra - Avian 1
+ - Extra - Avian 2
+ - Extra - Fungoid 1
+ - Extra - Humanoid 1
+ - Extra - Humanoid 2
+ - Extra - Mammalian 1
+ - Extra - Mammalian 2
+ - Extra - Molluscoid 1
+ - Extra - Molluscoid 2
+ - Extra - Plantoid 1
+ - Extra - Reptillian 1
+ - Extra - Reptillian 2
+ - Extra - Reptillian 3
+ - Goblin
+ - Human - African
+ - Human - American NA
+ - Human - American USA
+ - Human - Arabic
+ - Human - Asian
+ - Human - Austronesian
+ - Human - British
+ - Human - Celtic
+ - Human - Chinese
+ - Human - English
+ - Human - European
+ - Human - Extended
+ - Human - Franco-Iberian
+ - Human - French EU
+ - Human - French INT
+ - Human - German
+ - Human - Germanic
+ - Human - Hellenic
+ - Human - Hindi
+ - Human - Iberian
+ - Human - Italian
+ - Human - Japanese
+ - Human - Latino
+ - Human - Norse
+ - Human - Portuguese EU
+ - Human - Portuguese INT
+ - Human - Roman
+ - Human - Romance
+ - Human - Romanian
+ - Human - Russian
+ - Human - Slavic
+ - Human - Turkic
+ - Human - Yugoslavic
+ - Lizard
+ - Narivia - Rodah
+ - Orc
+ - RuneScape - Human
+ - StarCraft - Human
+ - StarCraft - Protoss
+ - StarWars - Human
